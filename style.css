@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', system-ui, sans-serif;
+  background: #f5fff8;
+  color: #1f2933;
+  line-height: 1.7;
+}
+
+.profile-header {
+  background: white;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.jumbotron-selayar {
+  padding: 60px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #00c853, #00e676);
+  color: white;
+}
+
+.jumbotron-selayar h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  list-style: none;
+  padding: 18px;
+}
+
+.profile-link {
+  margin-left: auto;
+}
+
+.profile-link a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.profile-link img {
+  width: 32px;
+  height: 32px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+nav a {
+  text-decoration: none;
+  color: #00a152;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #007e33;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 25px;
+  padding: 30px 8%;
+}
+
+.Card,
+.profile {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  margin-bottom: 25px;
+  transition: 0.3s;
+}
+
+.Card:hover {
+  transform: translateY(-5px);
+}
+
+.Always-image {
+  width: 100%;
+  border-radius: 14px;
+  margin: 15px 0;
+}
+
+h2 {
+  color: #00a152;
+  margin-bottom: 10px;
+}
+
+h3 {
+  color: #00c853;
+  margin-top: 15px;
+}
+
+.profile header {
+  text-align: center;
+}
+
+.profile img {
+  width: 120px;
+  margin-top: 10px;
+}
+
+table {
+  width: 100%;
+  margin-top: 15px;
+}
+
+th {
+  text-align: left;
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #00c853;
+  color: white;
+  margin-top: 30px;
+}
+
+@media (max-width: 1024px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 600px) {
+  .jumbotron-selayar h1 {
+    font-size: 1.6rem;
+  }
+
+  main {
+    padding: 20px;
+  }
+
+  .Card,
+  .profile {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .profile-link img {
+    width: 26px;
+    height: 26px;
+  }
+}
